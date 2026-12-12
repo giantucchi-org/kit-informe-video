@@ -1,5 +1,14 @@
 # Kit de vídeo de informe semanal
 
+> **Uso interno de Giantucchi.** Este kit se basa en [kit-informe-video](https://github.com/b3anthony/kit-informe-video),
+> creado por b3anthony, y se mantiene aquí para que el personal gestione los vídeos e informes semanales.
+> Es de uso interno: no lo compartas fuera del equipo. Si necesitas ayuda o quieres proponer una mejora, abre un
+> Pull Request o escribe a quien te lo entregó.
+>
+> **Licencia de Remotion:** el motor que dibuja los vídeos es gratis para personas y empresas de hasta 3 trabajadores.
+> Si el equipo que lo usa supera ese tamaño, la empresa necesita la licencia de pago de
+> [Remotion](https://www.remotion.dev/license). Confírmalo antes de usarlo de forma regular.
+
 Le das tu informe (.md, .txt, .pdf o .docx) a tu IA y te devuelve un vídeo de 1920×1080 con portada del equipo, tu parte
 (voz, escenas animadas, subtítulos y tu personaje hablando) y cierre.
 
@@ -9,7 +18,7 @@ comandos. Las instrucciones para la IA están en `AGENTS.md`.
 ## 1. Descargar
 
 ```bash
-git clone https://github.com/b3anthony/kit-informe-video.git
+git clone https://github.com/giantucchi-org/kit-informe-video.git
 ```
 
 ¿Sin git? Arriba en esta página: botón verde **`<> Code`** → **Download ZIP**, y descomprímelo.
